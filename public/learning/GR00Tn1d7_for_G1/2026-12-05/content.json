@@ -1,0 +1,38 @@
+{
+  "goal": "GR00T N1.7 for G1",
+  "dateTime": "2026-12-05",
+  "zh": {
+    "category": "GR00T N1.7 for G1",
+    "title": "重新采集 254 条数据，展示新一轮微调效果",
+    "summary": [
+      "重新采集了 254 条数据，用于 GR00T N1.7 的新一轮微调，并在 G1 真机上测试训练后的模型。",
+      "以下两个视频分别从外部视角和头部视角展示本轮训练后的任务执行效果，记录机器人的整体动作与操作过程。"
+    ]
+  },
+  "en": {
+    "category": "GR00T N1.7 for G1",
+    "title": "New Fine-Tuning Results with 254 Newly Collected Recordings",
+    "summary": [
+      "I collected a new dataset of 254 recordings for another round of GR00T N1.7 fine-tuning and tested the resulting model on the physical G1.",
+      "The two videos below show task execution after this training round from an external viewpoint and the robot's head-mounted viewpoint, documenting its overall movements and manipulation behavior."
+    ]
+  },
+  "media": [
+    {
+      "alt": {
+        "zh": "使用 254 条数据微调后的 G1 真机演示：外部视角",
+        "en": "Physical G1 demonstration after fine-tuning on 254 recordings: external viewpoint"
+      },
+      "type": "video",
+      "src": "videos/external_show.mp4"
+    },
+    {
+      "alt": {
+        "zh": "使用 254 条数据微调后的 G1 真机演示：头部视角",
+        "en": "Physical G1 demonstration after fine-tuning on 254 recordings: head-mounted viewpoint"
+      },
+      "type": "video",
+      "src": "videos/head_show.mp4"
+    }
+  ]
+}
