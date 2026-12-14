@@ -116,13 +116,16 @@ export const en = {
   publications: {
     title: 'Publications | Qin Chen',
     description: 'Publications and research output by Qin Chen.',
-    eyebrow: 'Research output',
     heading: 'Publications',
-    intro: 'Papers, technical reports, and research contributions will be collected here.',
-    index: 'PUBLICATIONS / 00',
-    emptyTitle: 'Work in progress',
-    emptyText: 'My research work is still in progress. Explore my projects and learning log for evidence of hands-on engineering, problem solving, and research direction.',
-    projectsAction: 'View projects',
-    learningAction: 'View learning log',
+    eyebrow: "Research output",
+    intro: "Papers, technical reports, and research contributions.",
+    rise: {
+      category: "Robot learning · VLA",
+      title: "RISE: Risk-Triggered Intervention with Structured Expansion for Vision-Language-Action Models",
+      abstractLabel: "Abstract",
+      abstract: "Vision-Language-Action (VLA) models typically generate a single action chunk at each decision step, which can be unreliable in multi-step manipulation. Test-time scaling can improve reliability by generating and verifying alternative actions, but many approaches apply candidate expansion at every step and sample actions under a fixed upstream VLM representation. We propose Risk-Triggered Intervention with Structured Expansion (RISE), a test-time framework that selectively reconsiders policy decisions and expands candidates across VLM latent and action spaces without updating the base VLA. Risk-Triggered Reconsideration uses a lightweight router trained with episode-level weak supervision to combine windowed VLM predictive entropy, normalized episode time, and task identity into a reconsideration score. When triggered, Hierarchical Decision Refinement generates similarity-guided latent alternatives and samples actions from each condition, while retaining the original action. An action-conditioned world model predicts short-horizon visual outcomes, and a frozen VLM selector selects among candidates using the task instruction and recent execution observations. RISE improves average success rates from 97.0% to 98.6% on LIBERO, 48.8% to 61.3% on SIMPLER-WidowX, and 66.0% to 80.7% on SIMPLER-Google Robot. Across seven real-world tasks, success increases from 44.3% to 63.6%.",
+      figureAlt: "RISE framework: risk-triggered reconsideration, hierarchical expansion of latent and action candidates, and selection based on predicted outcomes and prior observations.",
+      figureCaption: "RISE framework overview. Select the figure to view it at full size.",
+    },
   },
 } as const;

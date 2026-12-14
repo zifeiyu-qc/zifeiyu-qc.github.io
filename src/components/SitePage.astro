@@ -148,7 +148,30 @@ const visibleLearningGoals = page === 'learning'
   )}
 
   {page === 'publications' && (
-    <><section class="page-intro container"><p class="eyebrow">{t.publications.eyebrow}</p><h1>{t.publications.heading}</h1><p>{t.publications.intro}</p></section><section class="section container"><div class="empty-state"><span class="empty-index">{t.publications.index}</span><span class="empty-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3.5h7l4 4V20a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1Z"/><path d="M14 3.5V8h4M9 12h6m-6 4h4"/></svg></span><h2>{t.publications.emptyTitle}</h2><p>{t.publications.emptyText}</p><div class="empty-actions"><a class="button" href={getLocalizedPath(lang, 'projects')}>{t.publications.projectsAction}</a><a class="button" href={getLocalizedPath(lang, 'learning')}>{t.publications.learningAction}</a></div></div></section></>
+    <>
+      <section class="page-intro container">
+        <p class="eyebrow">{t.publications.eyebrow}</p>
+        <h1>{t.publications.heading}</h1>
+        <p>{t.publications.intro}</p>
+      </section>
+      <section class="section container" aria-labelledby="rise-title">
+        <article class="rise-paper">
+          <p class="eyebrow">{t.publications.rise.category}</p>
+          <h2 id="rise-title" lang="en">{t.publications.rise.title}</h2>
+          <section class="rise-abstract" aria-labelledby="rise-abstract-title">
+            <h3 id="rise-abstract-title">{t.publications.rise.abstractLabel}</h3>
+            <p>{t.publications.rise.abstract}</p>
+          </section>
+          <figure class="rise-figure">
+            <a href="/publications/rise/framework.png">
+              <img src="/publications/rise/framework.png" alt={t.publications.rise.figureAlt}
+                width="1879" height="985" decoding="async" />
+            </a>
+            <figcaption>{t.publications.rise.figureCaption}</figcaption>
+          </figure>
+        </article>
+      </section>
+    </>
   )}
 </BaseLayout>
 
@@ -254,3 +277,32 @@ const visibleLearningGoals = page === 'learning'
     });
   }
 </script>
+
+<style>
+  .rise-paper {
+    padding: clamp(1.1rem, 4vw, 2.8rem);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--surface);
+    box-shadow: var(--shadow);
+  }
+  .rise-paper h2 {
+    margin: 0.45rem 0 1.75rem;
+    max-width: 38ch;
+    font-size: clamp(1.55rem, 4vw, 2.6rem);
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+  }
+  .rise-abstract h3 { margin: 0 0 0.5rem; font-size: 1.15rem; }
+  .rise-abstract p { color: var(--muted); line-height: 1.8; max-width: 84ch; margin: 0; }
+  .rise-figure { margin: 1.75rem 0 0; }
+  .rise-figure a {
+    display: block;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: clamp(0.4rem, 1.4vw, 1rem);
+    background: #fff;
+  }
+  .rise-figure img { display: block; width: 100%; height: auto; }
+  .rise-figure figcaption { margin-top: 0.75rem; color: var(--muted); font-size: 0.9rem; line-height: 1.55; }
+</style>
