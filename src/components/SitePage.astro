@@ -286,16 +286,20 @@ const visibleLearningGoals = page === 'learning'
     background: var(--surface);
     box-shadow: var(--shadow);
   }
+  .rise-paper > .eyebrow { text-align: center; }
   .rise-paper h2 {
-    margin: 0.45rem 0 1.75rem;
+    margin: 0.45rem auto 1.75rem;
     max-width: 38ch;
+    text-align: center;
+    text-wrap: balance;
     font-size: clamp(1.55rem, 4vw, 2.6rem);
     line-height: 1.2;
     overflow-wrap: anywhere;
   }
-  .rise-abstract h3 { margin: 0 0 0.5rem; font-size: 1.15rem; }
-  .rise-abstract p { color: var(--muted); line-height: 1.8; max-width: 84ch; margin: 0; }
-  .rise-figure { margin: 1.75rem 0 0; }
+  .rise-abstract { max-width: 76ch; margin-inline: auto; }
+  .rise-abstract h3 { margin: 0 0 0.65rem; font-size: 1.15rem; text-align: center; }
+  .rise-abstract p { color: var(--muted); line-height: 1.8; margin: 0; text-align: start; overflow-wrap: anywhere; }
+  .rise-figure { max-width: 72rem; margin: 1.75rem auto 0; }
   .rise-figure a {
     display: block;
     border: 1px solid var(--line);
@@ -304,5 +308,5 @@ const visibleLearningGoals = page === 'learning'
     background: #fff;
   }
   .rise-figure img { display: block; width: 100%; height: auto; }
-  .rise-figure figcaption { margin-top: 0.75rem; color: var(--muted); font-size: 0.9rem; line-height: 1.55; }
+  .rise-figure figcaption { margin-top: 0.75rem; text-align: center; color: var(--muted); font-size: 0.9rem; line-height: 1.55; }
 </style>
