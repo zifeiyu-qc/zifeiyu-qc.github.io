@@ -163,10 +163,10 @@ const visibleLearningGoals = page === 'learning'
             <p>{t.publications.rise.abstract}</p>
           </section>
           <figure class="rise-figure">
-            <a href="/publications/rise/framework.png">
+            <div class="rise-figure-image">
               <img src="/publications/rise/framework.png" alt={t.publications.rise.figureAlt}
                 width="1879" height="985" decoding="async" />
-            </a>
+            </div>
             <figcaption>{t.publications.rise.figureCaption}</figcaption>
           </figure>
         </article>
@@ -301,7 +301,7 @@ const visibleLearningGoals = page === 'learning'
   .rise-abstract h3 { margin: 0 0 0.65rem; font-size: 1.15rem; text-align: center; }
   .rise-abstract p { color: var(--muted); line-height: 1.8; margin: 0; text-align: start; overflow-wrap: anywhere; }
   .rise-figure { width: 100%; margin: 1.65rem 0 0; }
-  .rise-figure a {
+  .rise-figure-image {
     display: block;
     border: 1px solid var(--line);
     border-radius: 12px;
